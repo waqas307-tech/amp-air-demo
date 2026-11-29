@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amp &amp; Air — Austin, TX | Electricians &amp; AC Repair, One Call for Both</title>
+  <meta name="description" content="Amp & Air — a family-run electrical and heating & cooling company in Austin, TX. Licensed in both trades, one $89 service call, prices in writing before work starts, and no overtime charge — ever.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Utility bar: the license numbers are the trust signal, so they sit at the very top -->
+  <div class="utility-bar">
+    <p class="licenses">TX Electrical Contractor <strong>TECL #38417</strong> · Master Electrician <strong>#512904</strong> · TX Air Conditioning <strong>TACLB #20874E</strong></p>
+    <p class="utility-hours">Open today: <strong id="today-hours">7:00 AM – 7:00 PM</strong> · <a href="tel:+15125550164">(512) 555-0164</a></p>
+  </div>
+
+  <!-- Header: name left, links right, sticks to the top while scrolling -->
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="Amp and Air home">
+      <span class="logo-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.2 2 4.8 13.4h5L8.6 22l8.6-11.7h-5.1L13.2 2Z"/></svg>
+      </span>
+      <span class="logo-text">Amp <em>&amp;</em> Air<span class="logo-sub">Electric · Heating · Cooling</span></span>
+    </a>
+    <button class="menu-button" id="menu-button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#electrical">Electrical</a>
+      <a href="#hvac">Heating &amp; Cooling</a>
+      <a href="#plan">Comfort Plan</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Area</a>
+      <a class="call-button" href="tel:+15125550164">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        (512) 555-0164
+      </a>
+    </nav>
+  </header>
+
+  <!-- Emergency band: the first thing a scared homeowner should see -->
+  <div class="emergency-band">
+    <p><strong>No power? No AC? No heat?</strong> A person answers, day or night — and nights and weekends cost the same as Tuesday morning.</p>
+    <a href="tel:+15125550164">Call now</a>
+  </div>
+
+  <!-- HERO: plain promise, two trades, the price card -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-badge">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+          &nbsp;4.9 from 1,150+ Austin reviews
+        </p>
+        <h1>Power out? AC down?<br><em>One call fixes both.</em></h1>
+        <p class="hero-sub">Amp &amp; Air is a family-run company licensed in both trades — electrical and heating &amp; cooling. When the AC quits because a breaker failed, you make one call and pay one service fee, not two. The price is in writing before we start, and it does not change.</p>
+        <div class="hero-buttons">
+          <a class="button" href="tel:+15125550164">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Call (512) 555-0164
+          </a>
+          <a class="button button-ghost" href="#electrical">See prices</a>
+        </div>
+        <div class="hero-chips">
+          <span>Licensed &amp; insured</span>
+          <span>No overtime charge, ever</span>
+          <span>Same-day emergencies</span>
+          <span>Family-run since 2009</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.pexels.com/photos/27928762/pexels-photo-27928762.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Amp and Air electrician working inside a home's breaker panel" width="1400" height="1050">
+        <div class="price-card">
+          <p class="price-card-top">Service call &amp; diagnosis</p>
+          <p class="price-card-price">$89 <span>— free with any repair you approve</span></p>
+          <p class="price-card-note">One fee covers both trades. Say no to the repair and $89 is all you owe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST POINTS: facts, not adjectives -->
+  <section class="trust" aria-label="Why call Amp and Air">
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 2.8V11c0 4.6-3 7.9-7 9.5C8 18.9 5 15.6 5 11V5.8L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 11.5l2.2 2.2L15.5 9.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Licensed in both trades</h3>
+        <p>Electrical TECL #38417 and Air Conditioning TACLB #20874E — look them up with the state, we would.</p>
+      </div>
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 3.5H12L20.5 12a2 2 0 0 1 0 2.8l-5.7 5.7a2 2 0 0 1-2.8 0L3.5 12V3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.6" stroke="currentColor" stroke-width="1.7"/></svg>
+        <h3>The price before the work</h3>
+        <p>One flat price, in writing, before any repair starts. If the price is going to move, you hear it from us first.</p>
+      </div>
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>No overtime charge</h3>
+        <p>2 PM or 2 AM, weekday or holiday — the rate is the rate. A person answers the phone around the clock.</p>
+      </div>
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3.5h9L19.5 8v12.5h-13.5v-17Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9h6M9 12.5h6M9 16h3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <h3>Warrantied in writing</h3>
+        <p>Every repair is covered for a full year — two years for Comfort Plan members — and it is on your invoice, not just said out loud.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ELECTRICAL: one trade, its own panel, counter-sheet prices -->
+  <section class="trade trade-electrical" id="electrical">
+    <div class="trade-inner">
+      <div class="trade-photo reveal">
+        <img src="https://images.pexels.com/photos/34054464/pexels-photo-34054464.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Electrician testing a panel with a multimeter to track down a fault" width="1000" height="1778" loading="lazy">
+        <p class="photo-caption">Fault-finding first. We would rather test for twenty minutes than guess with your money.</p>
+      </div>
+      <div class="trade-body">
+        <p class="eyebrow eyebrow-red">Electrical</p>
+        <h2>Panels, wiring, chargers — <em>done by licensed electricians</em></h2>
+        <p class="trade-intro">Every electrician on our trucks is licensed in Texas, and the big jobs — panels, chargers, generators — are permitted and inspected. Standard jobs carry a starting price below; anything unusual gets a flat written quote after we have seen it, before we touch it.</p>
+        <ul class="price-list">
+          <li><span class="job">Service call &amp; troubleshooting<em>free with any repair you approve</em></span><span class="dots"></span><span class="price">$89</span></li>
+          <li><span class="job">Outlet, switch or GFCI replacement</span><span class="dots"></span><span class="price">from $145</span></li>
+          <li><span class="job">Ceiling fan installation<em>on existing wiring</em></span><span class="dots"></span><span class="price">from $189</span></li>
+          <li><span class="job">Recessed lighting<em>four or more lights</em></span><span class="dots"></span><span class="price">from $165 <small>each</small></span></li>
+          <li><span class="job">Whole-home surge protection<em>fitted at the panel</em></span><span class="dots"></span><span class="price">from $349</span></li>
+          <li><span class="job">New dedicated circuit<em>hot tub, workshop, freezer</em></span><span class="dots"></span><span class="price">from $425</span></li>
+          <li><span class="job">Level 2 EV charger installation<em>permit included</em></span><span class="dots"></span><span class="price">from $749</span></li>
+          <li><span class="job">Panel upgrade to 200 amps<em>permit &amp; inspection included</em></span><span class="dots"></span><span class="price">from $1,850</span></li>
+          <li><span class="job">Whole-home standby generator<em>free in-home estimate first</em></span><span class="dots"></span><span class="price">from $9,900</span></li>
+        </ul>
+        <p class="trade-note">Older panel brands (Federal Pacific, Zinsco) are a fire risk we take seriously — if yours is one of them, we will show you why, in person, and quote the swap with no pressure either way.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO STRIP: the two jobs Austin asks about most -->
+  <section class="photo-strip" aria-label="Recent kinds of work">
+    <figure class="strip-photo reveal">
+      <img src="https://images.pexels.com/photos/27355827/pexels-photo-27355827.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Homeowner plugging in a wall-mounted EV charger in her garage" width="1000" height="667" loading="lazy">
+      <figcaption><strong>Charge at home.</strong> A Level 2 charger on its own circuit, permitted and inspected — from $749.</figcaption>
+    </figure>
+    <figure class="strip-photo reveal">
+      <img src="https://images.pexels.com/photos/17240687/pexels-photo-17240687.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Living room lit by recessed lights with a ceiling fan fitted overhead" width="1000" height="667" loading="lazy">
+      <figcaption><strong>Fans &amp; lighting.</strong> Ceiling fans from $189 and recessed lights from $165 each, on the wiring you already have.</figcaption>
+    </figure>
+  </section>
+
+  <!-- HEATING & COOLING: the second trade, cooler tint, same honesty -->
+  <section class="trade trade-hvac" id="hvac">
+    <div class="trade-inner trade-flip">
+      <div class="trade-photo reveal">
+        <img src="https://images.pexels.com/photos/6471913/pexels-photo-6471913.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Technician reading manifold gauges while servicing an outdoor AC unit" width="1000" height="1500" loading="lazy">
+        <p class="photo-caption">Gauges on, numbers first. A repair quote should come from readings, not from a sales script.</p>
+      </div>
+      <div class="trade-body">
+        <p class="eyebrow eyebrow-slate">Heating &amp; Cooling</p>
+        <h2>AC repair, heating, and <em>systems that fit the house</em></h2>
+        <p class="trade-intro">Same rule as the electrical side: we measure first, quote a flat price, then fix. And if your AC died because of an electrical fault, it is still one $89 service call — our two crews share a roof and a toolbox, so you never pay two companies to blame each other.</p>
+        <ul class="price-list">
+          <li><span class="job">AC or heating diagnostic<em>the same $89 call, free with repair</em></span><span class="dots"></span><span class="price">$89</span></li>
+          <li><span class="job">Seasonal tune-up<em>spring cooling or fall heating</em></span><span class="dots"></span><span class="price">$99 <small>reg. $159</small></span></li>
+          <li><span class="job">Repairs, quoted flat before we start<em>capacitors, contactors, blower motors</em></span><span class="dots"></span><span class="price">$189–$650</span></li>
+          <li><span class="job">Smart thermostat<em>installed and set up</em></span><span class="dots"></span><span class="price">from $225</span></li>
+          <li><span class="job">Whole-home air purifier</span><span class="dots"></span><span class="price">from $650</span></li>
+          <li><span class="job">Ductless mini-split, single zone<em>installed</em></span><span class="dots"></span><span class="price">from $4,200</span></li>
+          <li><span class="job">New AC system<em>installed, free written estimate</em></span><span class="dots"></span><span class="price">from $6,800</span></li>
+          <li><span class="job">Heat pump system<em>installed, free written estimate</em></span><span class="dots"></span><span class="price">from $7,400</span></li>
+        </ul>
+        <p class="trade-note">Been told you need a whole new system? Get our second opinion before you sign anything — it is free, and about a third of the time the honest answer is a repair.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW A VISIT WORKS: three steps, no surprises -->
+  <section class="steps" aria-label="How a visit works">
+    <div class="steps-inner">
+      <h2>How a visit <em>works</em></h2>
+      <div class="steps-grid">
+        <div class="step reveal">
+          <p class="step-num">1</p>
+          <h3>Call, and a person answers</h3>
+          <p>Tell us what stopped working. For emergencies we come out the same day whenever we can — nights and weekends included, at the same rate.</p>
+        </div>
+        <div class="step reveal">
+          <p class="step-num">2</p>
+          <h3>We find it, then price it</h3>
+          <p>The $89 service call covers the diagnosis across both trades. You get one flat price in writing before any repair starts.</p>
+        </div>
+        <div class="step reveal">
+          <p class="step-num">3</p>
+          <h3>You decide</h3>
+          <p>Approve it and we fix it, usually from the truck, and the $89 comes off the bill. Say no, and you owe the $89 and nothing more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMFORT PLAN: the membership, priced like a product -->
+  <section class="plan" id="plan">
+    <div class="plan-inner">
+      <div class="plan-photo reveal">
+        <img src="https://images.pexels.com/photos/6471911/pexels-photo-6471911.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Technician checking an outdoor AC unit with gauges during a tune-up" width="1000" height="1500" loading="lazy">
+      </div>
+      <div class="plan-body">
+        <p class="eyebrow eyebrow-light">The Comfort Plan</p>
+        <h2>Two tune-ups a year, <em>and the front of the line</em></h2>
+        <p class="plan-intro">Most breakdowns we fix in July were visible in April — a weak capacitor, a slow drain, a breaker running hot. The Comfort Plan puts both systems on a schedule, so small parts get found while they are still small.</p>
+        <ul class="plan-list">
+          <li>Two tune-ups a year — cooling in spring, heating in fall</li>
+          <li>An annual electrical safety check at the panel</li>
+          <li>Priority booking — members go to the front of the line</li>
+          <li>No service-call fee for members, and no overtime charge, ever</li>
+          <li>15% off repairs, parts and labor</li>
+          <li>Repairs warrantied for 2 years instead of 1 while the plan is active</li>
+        </ul>
+        <p class="plan-extra">A second system is +$12/month. Cancel any time with a phone call — no contract gymnastics.</p>
+      </div>
+      <aside class="plan-card reveal">
+        <p class="plan-card-top">Comfort Plan</p>
+        <p class="plan-card-price">$24<span>/month</span></p>
+        <p class="plan-card-alt">or $259 a year</p>
+        <a class="button button-light" href="tel:+15125550164">Join by phone</a>
+        <p class="plan-card-note">Tune-up on its own is $99 — the plan pays for itself the first time a member skips the service-call fee.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT: the family behind the trucks -->
+  <section class="about" id="about">
+    <div class="about-inner reveal">
+      <p class="eyebrow eyebrow-red">About us</p>
+      <h2>Started in a North Austin garage, <em>still family-run</em></h2>
+      <p>Dale Mercer spent twelve years working for other companies before he hung his master electrician license on his own wall in 2009. His rule from the first day is still the rule now: quote it in writing, charge the same at midnight as at noon, and if we would not pay for the repair in our own house, we do not sell it in yours.</p>
+      <p>The heating and cooling crew joined in 2013, because half the "AC problems" Dale was called to were electrical, and half the "electrical problems" were a dying air handler. One company, one phone number, one visit — it turned out to be what Austin homeowners wanted all along.</p>
+      <div class="about-stats">
+        <div class="stat"><strong>2009</strong><span>family-run since</span></div>
+        <div class="stat"><strong>14</strong><span>stocked trucks on the road</span></div>
+        <div class="stat"><strong>2 trades</strong><span>under one roof, one call</span></div>
+        <div class="stat"><strong>1,150+</strong><span>Google reviews, 4.9 average</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS: emergency stories, like the real ones -->
+  <section class="section reviews-band" id="reviews">
+    <p class="eyebrow eyebrow-red">Reviews</p>
+    <h2>What Austin <em>says about us</em></h2>
+    <div class="review-grid">
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>"Our 1970s panel kept tripping and two companies told us different stories. Dale's crew tested everything, showed me the scorch marks, and swapped in a 200-amp panel in one day — permit, inspection, all of it. The final bill matched the written quote to the dollar."</p>
+        <cite>— Randy C., Mueller</cite>
+      </article>
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>"The AC died at 9 on a Friday night in July with a house full of family. I called expecting a machine and got a person. A tech was here Saturday morning, no weekend surcharge, and the house was cool by lunch. That is how you earn a customer for life."</p>
+        <cite>— Melissa H., South Lamar</cite>
+      </article>
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>"They installed my EV charger, then put both AC units on the Comfort Plan. At the fall tune-up they caught a cracked heat exchanger before it turned into a Christmas emergency. Nobody tried to sell me a new system I did not need."</p>
+        <cite>— Greg T., Round Rock</cite>
+      </article>
+    </div>
+  </section>
+
+  <!-- VISIT: hours with today lit, service area, address -->
+  <section class="visit" id="visit">
+    <div class="visit-inner">
+      <div class="visit-hours reveal">
+        <p class="eyebrow eyebrow-red">Hours</p>
+        <h2>When we are <em>on the road</em></h2>
+        <table class="hours-table" id="hours-table">
+          <tr data-days="1"><td>Monday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr data-days="2"><td>Tuesday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr data-days="3"><td>Wednesday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr data-days="4"><td>Thursday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr data-days="5"><td>Friday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr data-days="6"><td>Saturday</td><td>8:00 AM – 4:00 PM</td></tr>
+          <tr data-days="0"><td>Sunday</td><td>Emergency calls only</td></tr>
+        </table>
+        <p class="today-note" id="today-note"></p>
+        <p class="visit-note">Emergencies do not keep office hours, and neither does our phone — for a no-power or no-AC emergency, call any time, any day.</p>
+      </div>
+      <div class="visit-area reveal">
+        <p class="eyebrow eyebrow-red">Service area</p>
+        <h2>Greater Austin, <em>from Georgetown to Kyle</em></h2>
+        <div class="area-chips">
+          <span>Austin</span><span>Round Rock</span><span>Cedar Park</span><span>Pflugerville</span><span>Georgetown</span><span>Leander</span><span>Lakeway</span><span>Buda</span><span>Kyle</span><span>San Marcos</span>
+        </div>
+        <p class="visit-address">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+          2525 W Anderson Lane, Austin, TX 78757
+        </p>
+        <p class="visit-phone">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <a href="tel:+15125550164">(512) 555-0164</a>
+        </p>
+        <a class="button button-ghost" href="https://maps.google.com/?q=2525+W+Anderson+Lane+Austin+TX" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT: ask for the work -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-copy reveal">
+        <p class="eyebrow eyebrow-light">Book a visit</p>
+        <h2>Tell us what <em>stopped working</em></h2>
+        <p>Call for anything urgent — the phone is faster than the form, and a person answers it. For quotes and questions, send the form and we will call you back within one working day.</p>
+        <p class="contact-phone"><a href="tel:+15125550164">(512) 555-0164</a></p>
+        <p class="contact-detail">Free written estimates on new systems, panel upgrades and generators. Free second opinions on replacement quotes from other companies.</p>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+        <label for="trade">What do you need?</label>
+        <select id="trade" name="trade">
+          <option>Electrical</option>
+          <option>Heating &amp; cooling</option>
+          <option>Not sure — something stopped working</option>
+          <option>The Comfort Plan</option>
+        </select>
+        <label for="message">What is going on?</label>
+        <textarea id="message" name="message" rows="4" placeholder="e.g. Half the house lost power last night and the breaker will not reset…"></textarea>
+        <button type="submit" class="button">Request a call back</button>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-name">Amp &amp; Air — Electric · Heating · Cooling</p>
+      <p>2525 W Anderson Lane, Austin, TX 78757 · <a href="tel:+15125550164">(512) 555-0164</a></p>
+      <p>TX Electrical Contractor License TECL #38417 · Master Electrician #512904 · TX Air Conditioning Contractor License TACLB #20874E · Licensed &amp; insured</p>
+      <p>Mon–Fri 7 AM – 7 PM · Sat 8 AM – 4 PM · Sun emergency calls only · Phones answered 24/7</p>
+      <p class="footer-fine">© <span id="year">2026</span> Amp &amp; Air. Family-run in Austin since 2009.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky call bar: phones only, always one tap from a call -->
+  <a class="sticky-call" href="tel:+15125550164">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    Call (512) 555-0164 — we answer 24/7
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
